@@ -1,6 +1,6 @@
 # AnimeTurnbased
 
-**Author:** Soumyadeep Sarkar · [LinkedIn](https://www.linkedin.com/in/soumyadeep-sarkar-b6a784b6/) · Idea and design by me, code written with [Claude Code](https://claude.com/claude-code)
+**Author:** Soumyadeep Sarkar · [LinkedIn](https://www.linkedin.com/in/soumyadeep-sarkar-b6a784b6) · Idea and design by me, code written with [Claude Code](https://claude.com/claude-code)
 
 > **Status: abandoned for now.** This project is on hold, and there's no code in this repository.
 
